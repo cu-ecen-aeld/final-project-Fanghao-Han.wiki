@@ -6,7 +6,16 @@ TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to
 TBD: Add your project overview, including goals and motivation.
 Include at least one block diagram showing all hardware components and interactions.
 
-![](https://drive.google.com/file/d/1MmOKyOpBxNNqAPKaEGeBCnTJgzW3hUpG/view?usp=sharing)
+## Diagrams
+Drawings are powered by draw.io, circuito.io.
+
+### System Block Diagram
+![System Block Diagram](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/blob/main/block%20diagram.JPG)
+
+### Hardware Setup
+![Hardware Setup](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/blob/main/hardware%20setup.JPG)
+
+
 
 # Target Build System
 Buildroot release 2020.02.x 
@@ -14,7 +23,10 @@ Buildroot release 2020.02.x
 # Hardware Platform
 TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Supported-Hardware).
 
-This project will be designed on Raspberry Pi 3B+ as a client.
+This project will be designed on **Raspberry Pi 3B+** as a client, with other peripherals listed below.
+* dht11 - Temperature sensor, this is where the data comes from.
+* 5V fan, PNP transistor - fan system, will be controlled via GPIO
+* LCD 1602 - Display temp, humidity, and fan status.
 
 # Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
@@ -24,10 +36,9 @@ TBD: Mention any open source project content you intend to use with the project,
 * socket programming
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
 
 * Buildroot raspberry pi
-* One-wire, SPI M2M protocols
+* One-wire, Serial M2M communication protocols
 
 
 # Shared Material
@@ -38,7 +49,7 @@ TBD: Modify the content below:
 
 Buildroot or Yocto Repository will be hosted at [TBD]
 
-ApplicationX code will be hosted in in a repository at [TBD]
+Application code will be hosted in a repository at [TBD]
 
 
 # Group Overview
