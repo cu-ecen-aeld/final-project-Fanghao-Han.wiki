@@ -1,6 +1,8 @@
 # Overview
 
-The purpose of this project is to develop an air cooling system prototype. The system includes a client (Raspberry Pi) and a server (Linux VM). Project will use the socket program for the communication between pi and virtual machine.
+**Goal**: The purpose of this project is to develop an **air cooling system prototype**. The system includes a client (Raspberry Pi) and a server (Linux PC). Client will control a fan's status based on real-time temperature reading, and display the temperature at the same time. 
+
+The project will use the socket program for the communication between pi and virtual machine.
 
 ## Diagrams
 Drawings are powered by draw.io, circuito.io.
@@ -11,13 +13,10 @@ Drawings are powered by draw.io, circuito.io.
 ### Hardware Setup
 ![Hardware Setup](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/blob/main/hardware%20setup.JPG)
 
-
-
 # Target Build System
 Buildroot release 2020.02.x 
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Supported-Hardware).
 
 This project will be designed on **Raspberry Pi 3B+** as a client, with other peripherals listed below.
 * dht11 - Temperature sensor, this is where the data comes from.
@@ -25,7 +24,7 @@ This project will be designed on **Raspberry Pi 3B+** as a client, with other pe
 * LCD 1602 - Display temp, humidity, and fan status.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+N/A
 
 # Previously Discussed Content
 
@@ -33,20 +32,17 @@ TBD: Mention any open source project content you intend to use with the project,
 
 # New Content
 
-* Buildroot raspberry pi
+* Buildroot on raspberry pi
 * One-wire, Serial M2M communication protocols
 
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+N/A
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-Application code will be hosted in a repository at [TBD]
-
+Buildroot Repository at [Buildroot repo](https://github.com/cu-ecen-5013/assignment-4-Fanghao-Han)
+Application code will be hosted at [App. repo](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/tree/main)
 
 # Group Overview
 N/A
