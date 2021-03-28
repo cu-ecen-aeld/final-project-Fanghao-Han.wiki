@@ -52,4 +52,4 @@ Application code will be hosted in a repository at [TBD]
 N/A
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+* [Project-Schedule](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/wiki/Project-Schedule)
