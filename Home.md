@@ -1,10 +1,9 @@
 Welcome to the final-project-Fanghao-Han wiki!
 
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
 
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+
+The purpose of this project is to develop an air cooling system prototype. The system includes a client (Raspberry Pi) and a server (Linux VM). Project will use the socket program for the communication between pi and virtual machine.
 
 ## Diagrams
 Drawings are powered by draw.io, circuito.io.
