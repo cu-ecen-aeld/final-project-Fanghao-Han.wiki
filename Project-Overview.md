@@ -1,8 +1,9 @@
 # Overview
 
-**Goal**: The purpose of this project is to develop an **air cooling system prototype**. The system includes a client (Raspberry Pi) and a server (Linux PC). Client will control a fan's status based on real-time temperature reading, and display the temperature at the same time. 
+**Goal and Motivation**: The purpose of this project is to develop an **air cooling system**.The system includes a client (Raspberry Pi) and a server (Linux PC). Client can control a fan's status based on real-time temperature reading, and display the temperature at the same time. Server could read temperature data, and other useful information from client, via a socket communication.
 
-The project will use the socket program for the communication between pi and virtual machine.
+This project is a prototype that the server can collect multiple clients' data. It was designed in only one channel due to the fact that limitation in time and hardware condition. After the final project, I expect to have a deeper understanding of buildroot implementation and socket programming, and it might be valuable to further develop this prototype.
+
 
 ## Diagrams
 Drawings are powered by draw.io, circuito.io.
