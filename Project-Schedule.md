@@ -14,11 +14,8 @@ Please use these status icons for the status column:
 :red_circle: Blocked (Issue should include DoD and contain link to blocker)
 
 ## Project Backlog
-| Target Milestone | Status             | Owner            | Issue Link       |
-| ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign:  | Dan              | [Raspberry Pi Buildroot Environment Setup](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
-| Sprint 1     | :red_circle:       | Dan              | [Package XYZ1 Addition](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
-| Sprint 1     | :x:                | Dan              | [DansAESDAwesomeApp initial implementation](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |
-| Sprint 2     | :red_circle:       | TBD              | [Add feature XYZ2 to DansAESDAwesomeApp](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/4) |
-| Sprint 2     | :red_circle:       | TBD              | [DansAESDAwesomeApp Integration with project XYZ1 ](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/5) |
-| Sprint 3     | :red_circle:       | TBD              | [DansAESDAwesomeApp add feature XYZ3](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/6) |
+| Target Milestone | Status       | Owner            | Issue Link       |
+| ---------------- | -------------| ---------------- | ---------------- |
+| Sprint 1     | :x:  | Han       | [Setup Buildroot Environment](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/issues/1) |
+| Sprint 2     | :x:  | Han       | [Add feature dht11](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/issues/2) |
+| Sprint 3     | :x:  | Han       | [Customize socket program](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/issues/3) |
