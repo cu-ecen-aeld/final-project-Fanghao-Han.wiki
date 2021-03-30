@@ -15,7 +15,7 @@ Drawings are powered by draw.io, circuito.io.
 ![Hardware Setup](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/blob/main/wiki/hardware%20setup.JPG)
 
 # Target Build System
-Buildroot release 2020.02.x 
+Buildroot release 2020.02.10 
 
 # Hardware Platform
 
