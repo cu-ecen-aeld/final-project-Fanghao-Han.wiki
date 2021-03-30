@@ -9,10 +9,10 @@ This project is a prototype that the server can collect multiple clients' data. 
 Drawings are powered by draw.io, circuito.io.
 
 ### System Block Diagram
-![System Block Diagram](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/blob/main/block%20diagram.JPG)
+![System Block Diagram](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/blob/main/wiki/block%20diagram.JPG)
 
 ### Hardware Setup
-![Hardware Setup](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/blob/main/hardware%20setup.JPG)
+![Hardware Setup](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/blob/main/wiki/hardware%20setup.JPG)
 
 # Target Build System
 Buildroot release 2020.02.x 
