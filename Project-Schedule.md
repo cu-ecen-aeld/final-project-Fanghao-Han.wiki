@@ -16,6 +16,6 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status       | Owner            | Issue Link       |
 | ---------------- | -------------| ---------------- | ---------------- |
-| Sprint 1     | :x:  | Han       | [Setup Buildroot Environment](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/issues/1) |
+| Sprint 1     | :heavy_plus_sign:  | Han       | [Setup Buildroot Environment](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/issues/1) |
 | Sprint 2     | :x:  | Han       | [Add feature dht11](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/issues/2) |
 | Sprint 3     | :x:  | Han       | [Customize socket program](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/issues/3) |
