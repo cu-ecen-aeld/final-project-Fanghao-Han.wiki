@@ -42,7 +42,7 @@ N/A
 
 # Source Code Organization
 
-Buildroot Repository at [Buildroot repo](https://github.com/cu-ecen-5013/assignment-4-Fanghao-Han)
+Buildroot Repository at [Buildroot repo](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/tree/main)
 
 Application code will be hosted at [App repo](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/tree/main)
 
