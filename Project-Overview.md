@@ -44,7 +44,7 @@ N/A
 
 Buildroot Repository at [Buildroot repo](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/tree/main)
 
-Application code will be hosted at [App repo](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/tree/main)
+Application code will be hosted at [App repo](https://github.com/Fanghao-Han/ecen-5013-final-project-application)
 
 # Group Overview
 N/A
