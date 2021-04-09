@@ -25,7 +25,7 @@ This project will be designed on **Raspberry Pi 3B+** as a client, with other pe
 * LCD 1602 - Display temp, humidity, and fan status.
 
 # Open Source Projects Used
-N/A
+* [wiring Pi](http://wiringpi.com/)
 
 # Previously Discussed Content
 
