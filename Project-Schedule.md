@@ -17,5 +17,5 @@ Please use these status icons for the status column:
 | Target Milestone | Status       | Owner            | Issue Link       |
 | ---------------- | -------------| ---------------- | ---------------- |
 | Sprint 1     | :heavy_check_mark:  | Han       | [Setup Buildroot Environment](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/issues/1) |
-| Sprint 2     | ✔️ :  | Han       | [Add feature dht11](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/issues/2) |
+| Sprint 2     | :heavy_check_mark:  | Han       | [Add feature dht11](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/issues/2) |
 | Sprint 3     | :x:  | Han       | [Customize socket program](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/issues/3) |
