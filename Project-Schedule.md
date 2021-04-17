@@ -18,4 +18,4 @@ Please use these status icons for the status column:
 | ---------------- | -------------| ---------------- | ---------------- |
 | Sprint 1     | :heavy_check_mark:  | Han       | [Setup Buildroot Environment](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/issues/1) |
 | Sprint 2     | :heavy_check_mark:  | Han       | [Add feature dht11](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/issues/2) |
-| Sprint 3     | :x:  | Han       | [Customize socket program](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/issues/3) |
+| Sprint 3     | :heavy_check_mark:  | Han       | [Customize socket program](https://github.com/cu-ecen-5013/final-project-Fanghao-Han/issues/3) |
