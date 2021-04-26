@@ -3,7 +3,7 @@
 This page provides an overview of Fanghao's contribution to the AESD Final Project
 
 # Video Outline
-See <TODO: insert link to video>
+See https://drive.google.com/file/d/1zfI-sLfJRz67l0tizmmLprH7sUFwgx4q/view?usp=sharing
 
 The video demonstrates:
 * Project Introduction
@@ -17,6 +17,6 @@ My most difficult challenge when implementing this project were:
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* 
-* 
+* Use buildroot to create a minimal OS for rpi
+* Embed socket programming into other application
 
