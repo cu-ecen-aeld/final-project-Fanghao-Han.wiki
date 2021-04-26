@@ -6,6 +6,7 @@ This page provides an overview of Fanghao's contribution to the AESD Final Proje
 See <TODO: insert link to video>
 
 The video demonstrates:
+* Project Introduction
 * Setup of buildroot
 * Connect to the raspberry pi using SSH
 * Feature Demonstration
