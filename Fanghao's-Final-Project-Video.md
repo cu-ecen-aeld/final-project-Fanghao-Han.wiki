@@ -8,7 +8,6 @@ See <TODO: insert link to video>
 The video demonstrates:
 * Project Introduction
 * Setup of buildroot
-* Connect to the raspberry pi using SSH
 * Feature Demonstration
 
 ## Challenges
